@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Segurfone</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#071a33;
+    color:white;
+    text-align:center;
+}
+
+/* CABECERA */
+header{
+    padding:40px 20px 20px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:48px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:22px;
+    opacity:0.8;
+}
+
+/* IMÁGENES GRANDES */
+.galeria{
+    display:flex;
+    flex-wrap:wrap;
+}
+
+.galeria img{
+    width:50%;
+    height:auto;
+    display:block;
+}
+
+/* MÓVIL */
+@media(max-width:800px){
+    .galeria img{
+        width:100%;
+    }
+}
+
+/* SECCIÓN TEXTO */
+section{
+    max-width:900px;
+    margin:auto;
+    padding:60px 30px;
+}
+
+.card{
+    background:white;
+    color:#0b3d91;
+    padding:30px;
+    border-radius:10px;
+    margin-bottom:30px;
+    text-align:left;
+}
+
+footer{
+    padding:30px;
+    opacity:0.7;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SEGURFONE</h1>
+    <p>Telecomunicaciones y Energía</p>
+</header>
+
+<!-- IMÁGENES -->
+<div class="galeria">
+    <img src="img1.png">
+    <img src="img2.png">
+</div>
+
+<section>
+
+<div class="card">
+<h2>Quiénes somos</h2>
+<p>
+Empresa especializada en telecomunicaciones, conectividad
+y optimización energética para empresas y particulares.
+</p>
+</div>
+
+<div class="card">
+<h2>Servicios</h2>
+<ul>
+<li>Telefonía e internet</li>
+<li>Fibra y soluciones empresariales</li>
+<li>Ahorro energético</li>
+<li>Consultoría tecnológica</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Contacto</h2>
+<p><strong>Teléfono:</strong> 607 294 917</p>
+<p><strong>Email:</strong> segurfone@gmail.com</p>
+<p><strong>Ubicación:</strong> C/Carrer del riu 9, Cullera, Valencia</p>
+
+<!-- MAPA GOOGLE -->
+<iframe 
+    src="https://www.google.com/maps?q=Carrer del riu 9Cullera,Valencia&output=embed"
+    width="100%" 
+    height="350" 
+    style="border:0; margin-top:20px; border-radius:10px;">
+</iframe>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Segurfone
+</footer>
+
+</body>
+</html>
